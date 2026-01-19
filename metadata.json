@@ -1,0 +1,5 @@
+{
+  "name": "Developer's Desk 3D Portfolio",
+  "description": "An immersive 3D portfolio experience using React Three Fiber. Navigate a developer's desk, interact with a monitor to see code, and a notebook for blog posts.",
+  "requestFramePermissions": []
+}
